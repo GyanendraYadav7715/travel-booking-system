@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: travel-booking-system
+  datasource:
+    url: jdbc:postgresql://localhost:5432/travel_db
+    username: myuser
+    password: mypassword
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+flight:
+  provider: mock # Can be 'mock' or 'real'
