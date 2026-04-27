@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: ${PROD_DB_URL}
+    username: ${PROD_DB_USER}
+    password: ${PROD_DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  data:
+    redis:
+      host: ${PROD_REDIS_HOST}
+      port: 6379
+
+gds:
+  api:
+    base-url: "https://api.amadeus.com/v1"
+    key: ${PROD_GDS_API_KEY}
+
+flight:
+  provider: real # Enforce real provider in prod

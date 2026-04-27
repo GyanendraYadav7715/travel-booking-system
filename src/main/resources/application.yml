@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: travel-booking-system
+  profiles:
+    active: "@spring.profiles.active@"
+
+# Common properties
+flight:
+  provider: mock # Can be 'mock' or 'real'

@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://dev-db.internal:5432/travel_db_dev
+    username: dev_user
+    password: dev_password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  data:
+    redis:
+      host: dev-redis.internal
+      port: 6379
+
+gds:
+  api:
+    base-url: "https://api.test.amadeus.com/v1"
+    key: "dev-amadeus-key"

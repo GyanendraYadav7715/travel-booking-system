@@ -1,6 +1,4 @@
 spring:
-  application:
-    name: travel-booking-system
   datasource:
     url: jdbc:postgresql://localhost:5432/travel_db
     username: myuser
@@ -19,5 +17,7 @@ spring:
       host: localhost
       port: 6379
 
-flight:
-  provider: mock # Can be 'mock' or 'real'
+gds:
+  api:
+    base-url: "http://localhost:9090/v1"
+    key: "local-mock-key"
